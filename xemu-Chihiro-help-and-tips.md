@@ -15,6 +15,10 @@ Xemu Chihiro fork by Tovarichtch
 
 To play Chihiro games, you will need a Chihiro Netboot Image (.bin) To do so you can use the link https://github.com/Tovarichtch/chihiro-netboot to create it.
 
+# First play performance
+
+Xemu will save and load Shaders used in-game on your first playthrough. It is entirely normal for some small hitches and stuttering and these will stop happening on subsequent playthroughs. This is on a per game basis so each game's first playthrough will experience some mildly before being butter smooth.
+
 # Card Reader
 
 Ghost Squad, Wangan Midnight Maximum Tune 1&2 and Gundam Battle Operating Simulator all support the in-game card system.
