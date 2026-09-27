@@ -3,12 +3,13 @@ Xemu Chihiro fork by Tovarichtch
 # Initial setup
 
 Create a folder to place your Chihiro BIOS files in. MAME's BIOS works great (chihiro.zip) but you need to extract the .zip file and place those files into the folder NOT the .zip. The BIOS files are labelled as you need them in the settings, here is a quick list of what you need: 
-chihiro_xbox_bios.bin
-fpr21042_m29w160et.bin
-ic10_g24lc64.bin
-ic11_24lc024.bin
-pc20_g24lc64.bin
-ver1305.bin <---- This is the DIMM Board network firmware
+
+* chihiro_xbox_bios.bin
+* fpr21042_m29w160et.bin
+* ic10_g24lc64.bin
+* ic11_24lc024.bin
+* pc20_g24lc64.bin
+* ver1305.bin <---- This is the DIMM Board network firmware
 
 Startup Xemu and click Settings... and go to the System section. Under the Files tab you can then direct the emulator where to look for your Chihiro and/or Xbox files.
 
