@@ -55,7 +55,7 @@ You can use up to two Light Guns here, to do so go to Settings... Chihiro and th
 
 Ghost Squad and Virtua Cop 3 will reload when you point your cursor off-screen. For The House of the Dead III, you need to use the pump button to reload. Ghost Squad and Virtua Cop 3 have a "Manual Reload" button which mimics pointing your cursor off screen, useful on Mice and Controllers.
 
-Want to play without your mouse pointer being in the way and stop the top bar constantly being up? Press F3 to toggle light gun mode and stop this from happening! Pressing F3 again will disabled this mode.
+Want to play without your mouse pointer being in the way and stop the top bar constantly being up? Press F3 to toggle light gun mode and stop this from happening! Pressing F3 again will disable this mode.
 
 # Sound and DSP
 
