@@ -43,6 +43,8 @@ After you have done this, the card you have created will be saved for that game,
 
 On Windows, cards can be found in C:\youraccount\youruser\AppData\Roaming\xemu\xemu\cards. You can create your own named card if you wish by simply creating a .txt file then changing it's file extension to .bin. Then you can load this card by using Settings... Chihiro and then Card Reader, then point it to where the file is located. This can also be used to load a different card if you wish!
 
+If you would like to skip the grind, get a head start or even reset your progress! You can use DogeHiro to edit your Ghost Squad card. https://github.com/Tovarichtch/dogehiro
+
 # Snapshots
 
 You can create save states known as "Snapshots" to instantly pick up where you left off! Each game has it's own four slots and can be used by pressing SHIFT+F5 through F8. Then to load this Snapshot, simply press F5 through F8 depending on which Snapshot slot you used.
