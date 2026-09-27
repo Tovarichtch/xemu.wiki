@@ -31,7 +31,7 @@ You can create save states known as "Snapshots" to instantly pick up where you l
 
 # Light Gun
 
-You can use up to two Light Guns here, to do so go to Settings... Chihiro and then Light Gun. If you want rawinput then tick to box to enable it. In this section you can also select a crosshair for each player in either PNG, JPG or BMP. If you have a Sinden light gun, then you can also enable a border with the toggle! After this, go to the top and click Devices, besides the Game tab, still in Chihiro settings. The pointer for Player 1 and 2 is the aim of the gun, so use the drop down box there to select the gun you'd like for each player.
+You can use up to two Light Guns here, to do so go to Settings... Chihiro and then Light Gun. If you want rawinput then tick the box to enable it. In this section you can also select a crosshair for each player in either PNG, JPG or BMP. If you have a Sinden light gun, then you can also enable a border with the toggle! After this, go to the top and click Devices, besides the Game tab, still in Chihiro settings. The pointer for Player 1 and 2 is the aim of the gun, so use the drop down box there to select the gun you'd like for each player.
 
 Ghost Squad and Virtua Cop 3 will reload when you point your cursor off-screen. For The House of the Dead III, you need to use the pump button to reload. Ghost Squad and Virtua Cop 3 have a "Manual Reload" button which mimics pointing your cursor off screen, useful on Mice and Controllers
 
