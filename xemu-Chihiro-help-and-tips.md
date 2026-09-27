@@ -2,14 +2,27 @@ Xemu Chihiro fork by Tovarichtch
 
 # Initial setup
 
-1. Create a folder to place your Chihiro BIOS files in. MAME's BIOS works great but you need to extract the .zip file and place those files into the folder NOT the .zip.
-2. Startup Xemu and click Settings... and go to the System section. Under the Files tab you can then direct the emulator where to look for your Chihiro and/or Xbox files.
-3. In the General section of the settings menu, you can set the Games directory also to look for your .bin files. A reboot of the emulator is required for the game to change. 
-4. Controls can be changed in the Chihiro section also. Each game has their own profile for their own unique controls.
-5. Reboot the emulator and the Chihiro boot screen will appear
-6. To load a game, click on Machine in the top left of the screen and click Load Disc... this will take you to your game directory. Make sure to look for the Chihiro netboot images and not Disc Image Files! Once you have selected your .bin go ahead and reboot the emulator.
-7. Gundam and OutRun 2 SP require the DIMM Board network firmware to boot. MAME has this as seganetw.zip. Extract and select it in the System menu alongside your other Chihiro files.
-8. Setup complete! Enjoy and have fun!
+Create a folder to place your Chihiro BIOS files in. MAME's BIOS works great (chihiro.zip) but you need to extract the .zip file and place those files into the folder NOT the .zip. The BIOS files are labelled as you need them in the settings, here is a quick list of what you need: 
+chihiro_xbox_bios.bin
+fpr21042_m29w160et.bin
+ic10_g24lc64.bin
+ic11_24lc024.bin
+pc20_g24lc64.bin
+ver1305.bin <---- This is the DIMM Board network firmware
+
+Startup Xemu and click Settings... and go to the System section. Under the Files tab you can then direct the emulator where to look for your Chihiro and/or Xbox files.
+
+In the General section of the settings menu, you can set the Games directory also to look for your .bin files. A reboot of the emulator is required for the game to change. 
+
+Controls can be changed in the Chihiro section also. Each game has their own profile for their own unique controls.
+
+Reboot the emulator and the Chihiro boot screen will appear
+
+To load a game, click on Machine in the top left of the screen and click Load Disc... this will take you to your game directory. Make sure to look for the Chihiro netboot images and not Disc Image Files! Once you have selected your .bin go ahead and reboot the emulator.
+
+Gundam and OutRun 2 SP require the DIMM Board network firmware to boot. MAME has this as seganetw.zip. Extract and select it in the System menu alongside your other Chihiro files.
+
+Setup complete! Enjoy and have fun!
 
 # Creating game files
 
@@ -76,3 +89,5 @@ Retail Xbox games can be played on this fork, however, due to experimental perfo
 ⠀⠀⠀⠀⠱⢆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡴⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠛⢦⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⠴⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠲⠤⣤⣤⣤⣄⠀⠀⠀⠀⠀⠀⠀⢠⣤⣤⠤⠴⠒⠛⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
+I wonder what this would be if I copied and pasted it into a text file... He is always watching you...
