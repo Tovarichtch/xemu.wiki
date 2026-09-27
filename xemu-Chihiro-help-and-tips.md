@@ -19,9 +19,11 @@ To play Chihiro games, you will need a Chihiro Netboot Image (.bin) To do so you
 
 Ghost Squad, Wangan Midnight Maximum Tune 1&2 and Gundam Battle Operating Simulator all support the in-game card system.
 
-To create your card, Ghost Squad and Gundam require you to insert your card with the C button (or whatever you have bound it too) Wangan requires you to purchase one and then that will be saved as your card in Settings... Chihiro and then Card Reader. For Ghost Squad Player 2's button to insert card by default is V (or whatever you have bound it too)
+To create your card, Ghost Squad and Gundam require you to insert your card with the C button (or whatever you have bound it too) Wangan requires you to purchase one and then that will be saved as your card in Settings... Chihiro and then Card Reader. For Ghost Squad, Player 2's button to insert card by default is V (or whatever you have bound it too)
 
-After you have done this, this card you have created will be saved for that game, and when you press your insert card button will read your saved card.
+After you have done this, the card you have created will be saved for that game, and when you press your insert card button will read your saved card.
+
+On Windows, cards can be found in C:\youraccount\youruser\AppData\Roaming\xemu\xemu\cards. You can create your own named card if you wish by simply creating a .txt file then changing it's file extension to .bin. Then you can load this card by using Settings... Chihiro and then Card Reader, then point it to where the file is located. This can also be used to load a different card if you wish!
 
 # Snapshots
 
@@ -29,11 +31,15 @@ You can create save states known as "Snapshots" to instantly pick up where you l
 
 # Light Gun
 
-You can use up to two Light Guns here, to do so go to Settings... Chihiro and then Light Gun. If you want rawinput then tick to box to enable it. In this section you can also select a crosshair for each player in either PNG, JPG or BMP. If you have a Sinden light gun, then you can also enable a border with the toggle! After this, go to the top and click Devices, besides the Game tab, still in Chihiro settings. The pointer for Player 1 and 2 is the aim of the gun, so use the drop down box there to select the gun you'd like for each player. 
+You can use up to two Light Guns here, to do so go to Settings... Chihiro and then Light Gun. If you want rawinput then tick to box to enable it. In this section you can also select a crosshair for each player in either PNG, JPG or BMP. If you have a Sinden light gun, then you can also enable a border with the toggle! After this, go to the top and click Devices, besides the Game tab, still in Chihiro settings. The pointer for Player 1 and 2 is the aim of the gun, so use the drop down box there to select the gun you'd like for each player. Ghost Squad and Virtua Cop 3 will reload when you point your cursor off-screen. For The House of the Dead III, you need to use the pump button to reload. Ghost Squad and Virtua Cop 3 have a "Manual Reload" button which mimics pointing your cursor off screen, useful on Mice and Controllers
 
 # Sound and DSP
 
 Xemu at base does not have Real-time DSP processing making some games sound a bit flat or uneven. If you have a powerful enough CPU, you can enable the DSP to much more accurately emulate the sound of the hardware. You can enable this in the Settings then Audio tab. Do not use if it makes framerates unplayable for you on your hardware.
+
+# Chihiro Type
+
+A warning for the Board type settings in Settings... Chihiro and Arcade Settings. The House of the Dead III and Crazy Taxi: High Roller REQUIRE Type 1 and will NOT boot on Type 3. Recommend to leave this on Auto to avoid any issues.
 
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡟⠋⠈⠙⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠤⢤⡀⠀⠀
