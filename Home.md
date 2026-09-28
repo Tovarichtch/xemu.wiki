@@ -4,7 +4,7 @@ For getting started and setup to experience Chihiro as it's never been seen befo
 
 TODO:
 
-Steering wheel
-Link cabinet
-Xbox retail games with light gun support
-Network outputs
+* Steering wheel
+* Link cabinet
+* Xbox retail games with light gun support
+* Network outputs
