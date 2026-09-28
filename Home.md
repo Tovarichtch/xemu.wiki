@@ -6,5 +6,4 @@ TODO:
 
 * Steering wheel
 * Link cabinet
-* Xbox retail games with light gun support
 * Network outputs
