@@ -65,9 +65,13 @@ Xemu at base does not have Real-time DSP processing making some games sound a bi
 
 A warning for the Board type settings in Settings... Chihiro and Arcade Settings. The House of the Dead III and Crazy Taxi: High Roller REQUIRE Type 1 and will NOT boot on Type 3. Recommend to leave this on Auto to avoid any issues.
 
-# Retail Xbox games
+# Retail Xbox games & Light Gun support
 
-Retail Xbox games can be played on this fork, however, due to experimental performance settings, some games that are normally playable on Xemu may not work. This is designed to be primarily for Chihiro games and Xbox games are entirely experimental. 
+Retail Xbox games can be played on this fork, however, due to experimental performance settings, some games that are normally playable on Xemu may not work. This is designed to be primarily for Chihiro games and Xbox games are entirely experimental. The House of the Dead III (Xbox) and Silent Scope Complete can be played with a light gun. 
+
+To do so, go to Settings... and then Input. In port 1 set Emulated Device to Light Gun and your "Aims With" device to your gun or your mouse. Input device should be set to Keyboard and you can bind your Start and Back buttons here. If you are using a Mouse, left click should be the trigger and right click should be button "B". For actual light guns, this should be the same. Your trigger will be the trigger and your reload button will be button "B". For Start and Back, set those to what your gun mimics with the Keyboard, for example, RetroShooters have one button as "1" and a second button as "5".
+
+Because of the way Xemu has this handled, you can only use one light gun at a time.
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡟⠋⠈⠙⣦⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠤⢤⡀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠈⢇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⠞⠀⠀⢠⡜⣦⠀
