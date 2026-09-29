@@ -33,6 +33,12 @@ To play Chihiro games, you will need a Chihiro Netboot Image (.bin) To do so you
 
 Xemu will save and load Shaders used in-game on your first playthrough. It is entirely normal for some small hitches and stuttering and these will stop happening on subsequent playthroughs. This is on a per game basis so each game's first playthrough will experience some mildly before being butter smooth.
 
+# Calibrating Guns and Steering Wheels
+
+The Light Gun games and Wangan Midnight Maximum Tune 1&2 require calibration in the Chihiro Test menu. To do this, press your Test menu button (default is 0) and use the Service button (default is 9) to scroll to Enter Game Test. Once inside, for The House of the Dead III it is Gun Setting and for Ghost Squad and Virtua Cop 3 it is Gun Adjustment. House of the Dead III calibrates each player separately and requires you to shoot at the crosshairs as instructed. Virtua Cop 3 and Ghost Squad require you to shoot five different points on the screen. Shoot the top dot and then use the Service button to scroll down to the next option and repeat until all five buttons have been shot. Once you have done this, simply leave the test menu and go back to the game. The guns are now calibrated!
+
+For the Wangan games, in the Game Test Menu it is located in I/O TEST, then in GO TO [I/F] INITIALIZE. Once inside this menu make sure to not touch any controls and press the Test button, it will say INITIALIZE SET OK! and you will be taken to the Switch test. From here you should see that your controls are now properly calibrated and will need to press Service AND Test together to exit and return back to the game.
+
 # Card Reader
 
 Ghost Squad, Wangan Midnight Maximum Tune 1&2 and Gundam Battle Operating Simulator all support the in-game card system.
